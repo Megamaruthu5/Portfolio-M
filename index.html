@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Portfolio.</div>
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="resume.pdf" target="_blank">Resume</a>
+    <a href="https://github.com/Megamaruthu5" target="_blank" class="nav-git">GitHub</a>
+</nav>
+</header>
+
+    <!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-content">
+        <!-- Profile Picture Container -->
+        <div class="profile-img-container">
+            <img src="profile.jpeg" alt="Your Name" class="profile-img">
+        </div>
+        
+        <h1>Hi, I'm <span class="highlight">Megavarshini</span></h1>
+        <h2>Aspiring Cloud Engineer & Full-Stack Developer</h2>
+        <p>B.Tech Information Technology Student at KGiSL Institute of Technology. Building scalable web applications today, designing resilient cloud architectures for tomorrow.</p>
+        
+        <!-- Hero Action Buttons -->
+        <div class="hero-btns">
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="resume.pdf" download="YourName_Resume.pdf" class="btn btn-outline">Download Resume</a>
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <hr class="separator">
+        <p>I am a 3rd-year B.Tech Information Technology student at <strong>KGiSL Institute of Technology</strong> with a strong foundation in full-stack development and a deep interest in cloud computing. I bridge the gap between building robust web applications and deploying them efficiently. Currently, I am expanding my knowledge in cloud architecture, DevOps automation, and scalable infrastructure, aiming to transition into a full-time Cloud Engineer role.</p>
+    </section>
+    <section id="skills" class="skills-section">
+        <h2>Technical Skills</h2>
+        <hr class="separator">
+    <div class="skills-container">
+    <div class="skill-card">
+        <h3>Cloud & DevOps</h3>
+        <p>AWS (EC2, S3, IAM), Docker, Linux Systems, Cloud Architecture Concepts</p>
+    </div>
+    <div class="skill-card">
+        <h3>Full-Stack Development</h3>
+        <p>HTML5, CSS, JavaScript, Express, REST APIs</p>
+    </div>
+    <div class="skill-card">
+        <h3>Databases & Tools</h3>
+        <p>MongoDB, MySQL, Git & GitHub, Postman, Visual Studio Code</p>
+    </div>
+</div>
+    
+
+    <section id="projects" class="projects-section">
+        <h2>Featured Projects</h2>
+        <hr class="separator">
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Nexus Bank System</h3>
+                <p>A full-stack banking application featuring a multi-stage loan approval workflow and role-based access control built with a clean UI.</p>
+            </div>
+            <div class="project-card">
+                <h3>Infant Cry AI Classifier</h3>
+                <p>An audio analysis project leveraging machine learning to extract MFCC features and classify acoustic data for clinical severity scores.</p>
+            </div>
+            <div class="project-card">
+                <h3>Zobot</h3>
+                <p>An internal resource locator bot designed to automate ticketing workflows and improve team operations seamlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+    <h2>Get In Touch</h2>
+    <hr class="separator">
+    
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Feel free to reach out for collaborations or cloud/full-stack opportunities.</p>
+            <div class="info-details">
+                <p><strong>Email:</strong> <a href="mailto:megavarshini400@gmail.com">megavarshini400@gmail.com</a></p>
+                <p><strong>Phone:</strong> <a href="tel:+917695957857">+91 76959 57857</a></p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/Megamaruthu5" target="_blank">github.com/Megamaruthu5</a></p>
+            </div>
+        </div>
+
+        <form class="contact-form" onsubmit="return false;">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+    <footer>
+    <p>&copy; 2026 Megavarshini| Aspiring Cloud Engineer</p>
+    <p style="margin-top: 0.5rem;">
+        <a href="https://github.com/Megamaruthu5" target="_blank" style="color: #64748b; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#64748b'">GitHub Profile</a>
+    </p>
+</footer>
+</body>
+</html>
